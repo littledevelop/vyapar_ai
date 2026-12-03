@@ -1,5 +1,11 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## VyaparAI PRO routes
+
+- `/` — Public product landing page
+- `/app` — Bill workspace and business dashboard
+- `/api/extract-bill` — Bill extraction API (requires `OPENAI_API_KEY` in `.env.local`)
+
 ## Getting Started
 
 First, run the development server:
